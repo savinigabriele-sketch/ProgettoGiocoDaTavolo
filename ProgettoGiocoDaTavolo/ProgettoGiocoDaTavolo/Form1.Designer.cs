@@ -28,44 +28,36 @@
         /// </summary>
         private void InitializeComponent()
         {
-            pictureBox1 = new PictureBox();
-            button1 = new Button();
-            ((System.ComponentModel.ISupportInitialize)pictureBox1).BeginInit();
+            btn_inizia = new Button();
             SuspendLayout();
             // 
-            // pictureBox1
+            // btn_inizia
             // 
-            pictureBox1.Location = new Point(384, 21);
-            pictureBox1.Name = "pictureBox1";
-            pictureBox1.Size = new Size(100, 50);
-            pictureBox1.TabIndex = 0;
-            pictureBox1.TabStop = false;
-            // 
-            // button1
-            // 
-            button1.Location = new Point(367, 145);
-            button1.Name = "button1";
-            button1.Size = new Size(75, 23);
-            button1.TabIndex = 1;
-            button1.Text = "button1";
-            button1.UseVisualStyleBackColor = true;
+            btn_inizia.BackColor = Color.SandyBrown;
+            btn_inizia.Font = new Font("Segoe UI", 14.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            btn_inizia.Location = new Point(586, 323);
+            btn_inizia.Name = "btn_inizia";
+            btn_inizia.Size = new Size(150, 61);
+            btn_inizia.TabIndex = 0;
+            btn_inizia.Text = "INIZIA";
+            btn_inizia.UseVisualStyleBackColor = false;
             // 
             // Form1
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
+            BackgroundImage = Properties.Resources.Corsa_dei_Cavalli_al_Tramonto;
+            BackgroundImageLayout = ImageLayout.Stretch;
             ClientSize = new Size(800, 450);
-            Controls.Add(button1);
-            Controls.Add(pictureBox1);
+            Controls.Add(btn_inizia);
+            DoubleBuffered = true;
             Name = "Form1";
             Text = "Form1";
-            ((System.ComponentModel.ISupportInitialize)pictureBox1).EndInit();
             ResumeLayout(false);
         }
 
         #endregion
 
-        private PictureBox pictureBox1;
-        private Button button1;
+        private Button btn_inizia;
     }
 }
