@@ -69,5 +69,65 @@ namespace ProgettoGiocoDaTavolo.Properties {
                 return ((System.Drawing.Bitmap)(obj));
             }
         }
+        
+        /// <summary>
+        ///   Cerca una risorsa localizzata di tipo System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap Plancia_colorata_della_corsa_dei_cavalli {
+            get {
+                object obj = ResourceManager.GetObject("Plancia colorata della corsa dei cavalli", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Cerca una risorsa localizzata di tipo System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap plancia_corsa_cavalli_2_giocatori {
+            get {
+                object obj = ResourceManager.GetObject("plancia_corsa_cavalli_2_giocatori", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Cerca una risorsa localizzata di tipo System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap plancia_corsa_cavalli_3_giocatori {
+            get {
+                object obj = ResourceManager.GetObject("plancia_corsa_cavalli_3_giocatori", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Cerca una risorsa localizzata di tipo System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap plancia_corsa_cavalli_3_giocatori1 {
+            get {
+                object obj = ResourceManager.GetObject("plancia_corsa_cavalli_3_giocatori1", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Cerca una risorsa localizzata di tipo System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap setup_riferimento_completo {
+            get {
+                object obj = ResourceManager.GetObject("setup_riferimento_completo", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Cerca una risorsa localizzata di tipo System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap sfondo_setup {
+            get {
+                object obj = ResourceManager.GetObject("sfondo_setup", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
     }
 }

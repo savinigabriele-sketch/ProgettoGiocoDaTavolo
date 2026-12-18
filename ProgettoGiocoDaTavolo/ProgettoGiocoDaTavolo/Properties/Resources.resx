@@ -118,7 +118,25 @@
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <assembly alias="System.Windows.Forms" name="System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
+  <data name="plancia_corsa_cavalli_3_giocatori" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\plancia_corsa_cavalli_3_giocatori.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Plancia colorata della corsa dei cavalli" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\Plancia colorata della corsa dei cavalli.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
   <data name="Corsa dei Cavalli al Tramonto" type="System.Resources.ResXFileRef, System.Windows.Forms">
     <value>..\Resources\Corsa dei Cavalli al Tramonto.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="plancia_corsa_cavalli_3_giocatori1" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\plancia_corsa_cavalli_3_giocatori1.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="plancia_corsa_cavalli_2_giocatori" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\plancia_corsa_cavalli_2_giocatori.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="setup_riferimento_completo" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\setup_riferimento_completo.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="sfondo_setup" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\sfondo_setup.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
 </root>

@@ -6,5 +6,10 @@ namespace ProgettoGiocoDaTavolo
         {
             InitializeComponent();
         }
+
+        private void btn_inizia_Click(object sender, EventArgs e)
+        {
+
+        }
     }
 }

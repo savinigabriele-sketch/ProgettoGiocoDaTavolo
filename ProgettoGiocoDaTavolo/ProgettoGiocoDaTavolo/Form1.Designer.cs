@@ -29,6 +29,8 @@
         private void InitializeComponent()
         {
             btn_inizia = new Button();
+            label1 = new Label();
+            label2 = new Label();
             SuspendLayout();
             // 
             // btn_inizia
@@ -41,6 +43,23 @@
             btn_inizia.TabIndex = 0;
             btn_inizia.Text = "INIZIA";
             btn_inizia.UseVisualStyleBackColor = false;
+            btn_inizia.Click += btn_inizia_Click;
+            // 
+            // label1
+            // 
+            label1.AutoSize = true;
+            label1.Location = new Point(481, 238);
+            label1.Name = "label1";
+            label1.Size = new Size(0, 15);
+            label1.TabIndex = 2;
+            // 
+            // label2
+            // 
+            label2.AutoSize = true;
+            label2.Location = new Point(481, 280);
+            label2.Name = "label2";
+            label2.Size = new Size(0, 15);
+            label2.TabIndex = 3;
             // 
             // Form1
             // 
@@ -49,15 +68,20 @@
             BackgroundImage = Properties.Resources.Corsa_dei_Cavalli_al_Tramonto;
             BackgroundImageLayout = ImageLayout.Stretch;
             ClientSize = new Size(800, 450);
+            Controls.Add(label2);
+            Controls.Add(label1);
             Controls.Add(btn_inizia);
             DoubleBuffered = true;
             Name = "Form1";
             Text = "Form1";
             ResumeLayout(false);
+            PerformLayout();
         }
 
         #endregion
 
         private Button btn_inizia;
+        private Label label1;
+        private Label label2;
     }
 }
