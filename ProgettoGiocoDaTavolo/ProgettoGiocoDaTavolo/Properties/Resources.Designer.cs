@@ -63,9 +63,69 @@ namespace ProgettoGiocoDaTavolo.Properties {
         /// <summary>
         ///   Cerca una risorsa localizzata di tipo System.Drawing.Bitmap.
         /// </summary>
+        internal static System.Drawing.Bitmap cavallo_blu {
+            get {
+                object obj = ResourceManager.GetObject("cavallo_blu", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Cerca una risorsa localizzata di tipo System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap cavallo_giallo {
+            get {
+                object obj = ResourceManager.GetObject("cavallo_giallo", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Cerca una risorsa localizzata di tipo System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap cavallo_rosso {
+            get {
+                object obj = ResourceManager.GetObject("cavallo_rosso", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Cerca una risorsa localizzata di tipo System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap cavallo_verde {
+            get {
+                object obj = ResourceManager.GetObject("cavallo_verde", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Cerca una risorsa localizzata di tipo System.Drawing.Bitmap.
+        /// </summary>
         internal static System.Drawing.Bitmap Corsa_dei_Cavalli_al_Tramonto {
             get {
                 object obj = ResourceManager.GetObject("Corsa dei Cavalli al Tramonto", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Cerca una risorsa localizzata di tipo System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap pannello_scelta {
+            get {
+                object obj = ResourceManager.GetObject("pannello_scelta", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Cerca una risorsa localizzata di tipo System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap pannello_scelta1 {
+            get {
+                object obj = ResourceManager.GetObject("pannello_scelta1", resourceCulture);
                 return ((System.Drawing.Bitmap)(obj));
             }
         }
